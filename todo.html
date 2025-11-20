@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Todo App</h2>
+
+  <form id="add-item-form">
+    <input
+      type="text"
+      id="item-input"
+      name="taskName"
+      placeholder="Enter task"
+      required
+    />
+    <button type="submit" id="addButton">Add Item</button>
+  </form>
+
+  <h2>My List</h2>
+  <ul id="item-list">
+    <!-- New list items will be added here -->
+  </ul>
+
+  <!-- This div is for dynamic content only, nothing should be rendered here statically -->
+  <div id="app-root"></div>
+  <script src="todo.js"></script>
+</body>

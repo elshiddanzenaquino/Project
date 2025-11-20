@@ -1,0 +1,164 @@
+/* ============ Global Reset ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f5f6f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ============ Headers ============ */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c2c2c;
+}
+
+/* ============ Form ============ */
+form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+#item-input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fff;
+  transition: all 0.25s ease;
+}
+
+#item-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  outline: none;
+}
+
+#addButton {
+  padding: 14px 20px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#addButton:hover {
+  background: #2563eb;
+}
+
+#addButton:active {
+  transform: scale(0.97);
+}
+
+/* ============ Task List ============ */
+#item-list {
+  list-style: none;
+  width: 100%;
+  max-width: 500px;
+}
+
+#item-list li {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px 20px 16px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: box-shadow 0.25s ease, transform 0.15s ease;
+  position: relative;
+}
+
+#item-list li:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+/* ============ Completed Task ============ */
+#item-list li.checked {
+  background: #eefbf2;
+  border-color: #a7e3b3;
+  text-decoration: line-through;
+  color: #6a6a6a;
+}
+
+/* ============ Timestamp ============ */
+.timestamp {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+/* ============ Edit & Delete Buttons ============ */
+.edit-btn,
+.close {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.edit-btn {
+  right: 45px;
+  color: #3b82f6;
+}
+
+.edit-btn:hover {
+  color: #1d4ed8;
+}
+
+.close {
+  right: 12px;
+  color: #ef4444;
+  font-weight: 700;
+}
+
+.close:hover {
+  color: #dc2626;
+}
+
+/* ============ Inline Edit Input ============ */
+.edit-input {
+  padding: 10px 12px;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 1rem;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+}
+
+.edit-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  outline: none;
+}

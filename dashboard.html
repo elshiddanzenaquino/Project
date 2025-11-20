@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Junior Web Developer</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="dash.css" />
+  </head>
+  <body>
+    <div class="container text-center dashboard-header">
+      <h1 class="fw-bold">Hi!</h1>
+      <p id="welcomeMessage" class="mb-4">Loading user data...</p>
+
+      <div class="col-lg-8 mx-auto">
+        <p class="lead mb-4">
+          Welcome to my practice dashboard! This project is a hands-on showcase
+          of my progress as a junior web developer. Each page demonstrates my
+          work in HTML, CSS, and JavaScript, emphasizing clean, maintainable
+          code and user-friendly interfaces. I’m continuously learning, building
+          my skills, and preparing for professional growth in web development.
+        </p>
+
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+          <button
+            type="button"
+            id="calculator"
+            class="btn btn-primary btn-lg btn-custom"
+          >
+            Calculator
+          </button>
+          <button
+            type="button"
+            id="todo-page"
+            class="btn btn-primary btn-lg btn-custom"
+          >
+            Todo
+          </button>
+          <button
+            type="button"
+            id="signout-button"
+            class="btn btn-secondary btn-lg btn-custom"
+          >
+            Sign Out
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

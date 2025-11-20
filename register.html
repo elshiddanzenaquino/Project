@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+    <title>Register</title>
+  </head>
+
+  <body>
+    <h1>Register a User</h1>
+
+    <!-- Inputs remain, but the containing <form> tag is removed -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required /><br /><br />
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required /><br /><br />
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required /><br /><br />
+
+    <!-- We add an ID to the button to reference it in JS -->
+    <button type="button" id="submitButton">Register</button>
+    <button type="button" id="back-login">Back</button>
+
+    <p id="messageArea" style="color: green"></p>
+
+    <!-- This script file will contain our logic -->
+    <script src="register.js"></script>
+  </body>
+</html>
